@@ -1,0 +1,20 @@
+Proprietary License
+
+Copyright (c) 2026 Eyepic S.L. All rights reserved.
+
+This plugin package (the files in this repository, including the plugin manifest, connector configuration, skills, scripts, and documentation) is the property of Eyepic S.L. ("Eyepic"). It is made available publicly for transparency and for use with the Eye.Photo service only.
+
+Permitted use. You may install and use this plugin with Claude to access the Eye.Photo service, subject to the Eye.Photo Terms of Service at https://eye.photo/terms-of-service and Privacy Policy at https://eye.photo/privacy-policy.
+
+Restrictions. Except as expressly permitted above, you may not:
+1. modify, adapt, translate, or create derivative works of this plugin;
+2. copy, redistribute, publish, sublicense, sell, or otherwise make this plugin or any part of it available to others, other than by using the official plugin published by Eyepic;
+3. remove or alter any copyright, trademark, or other proprietary notice.
+
+No other rights are granted. All rights not expressly granted are reserved by Eyepic S.L.
+
+Warranty disclaimer. The plugin is provided "as is", without warranty of any kind, express or implied, including merchantability, fitness for a particular purpose, and non-infringement. Use of the Eye.Photo service is governed by its Terms of Service, including its limitation of liability.
+
+Governing law. This license is governed by the laws of Spain. The courts located in Spain have jurisdiction over any dispute relating to this license.
+
+Contact. Questions about this license: contact@eyepic.app

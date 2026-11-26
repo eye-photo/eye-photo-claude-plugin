@@ -1,0 +1,17 @@
+{
+  "name": "eye-photo",
+  "displayName": "Eye.Photo",
+  "version": "1.4.7",
+  "description": "Get Eye.Photo product help, plan and billing summaries, invoices and PDFs, studio downloads and installation guidance, and manage supported studio workflows.",
+  "author": {
+    "name": "EYEPIC, S.L.",
+    "url": "https://eye.photo"
+  },
+  "homepage": "https://eye.photo",
+  "keywords": ["photography", "iris", "studio", "art", "reports"],
+  "icon": "./icon.png",
+  "supportUrl": "https://eye.photo/contact-us",
+  "privacyPolicyUrl": "https://eye.photo/privacy-policy",
+  "termsOfServiceUrl": "https://eye.photo/terms-of-service",
+  "documentationUrl": "https://eye.photo"
+}

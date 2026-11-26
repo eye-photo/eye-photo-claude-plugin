@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "eye-photo": {
+      "type": "http",
+      "url": "https://eye.photo/mcp/plugin"
+    }
+  }
+}
